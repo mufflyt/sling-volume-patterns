@@ -1,0 +1,8 @@
+check_order,check_label,surgeon_group,risk_ratio,conf_low,conf_high
+1,No adjustment,"Urogynecologists, OB/GYN-trained",2.39623,1.80282,3.184966
+1,No adjustment,"Urogynecologists, urology-trained",2.690929,1.855197,3.903144
+2,Same starting volume,"Urogynecologists, OB/GYN-trained",2.032873,1.532115,2.697299
+2,Same starting volume,"Urogynecologists, urology-trained",2.220138,1.560056,3.159511
+3,Also years since graduation and sex,"Urogynecologists, OB/GYN-trained",1.835946,1.39415,2.417743
+3,Also years since graduation and sex,"Urogynecologists, urology-trained",1.808942,1.271562,2.573427
+4,Certified by 2014 (OB/GYN only),"Urogynecologists, OB/GYN-trained",2.057244,1.550002,2.730481

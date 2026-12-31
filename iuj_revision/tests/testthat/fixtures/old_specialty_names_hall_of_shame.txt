@@ -1,0 +1,6 @@
+npi	nppes_provider_last_org_name	nppes_entity_code	nppes_provider_state	provider_type	place_of_Service	hcpcs_code	line_srvc_cnt	bene_unique_cnt	average_Medicare_allowed_amt
+0000000001	CPT copyright 2011 American Medical Association. All Rights Reserved.								
+1000000001	MADE UP	I	CO	Obstetrics/Gynecology	F	57288	20	18	640
+1000000002	MADE UP	I	CO	Gynecological/Oncology	F	57288	12	11	640
+1000000003	MADE UP	I	CO	Urology	F	57288	15	14	640
+1000000003	MADE UP	I	CO	Urology	F	52000	99	90	100

@@ -1,0 +1,5 @@
+physician_group,training,n_physicians,median_baseline_volume,p25_baseline_volume,p75_baseline_volume
+Generalists,OB/GYN,154,13.75,12,18
+Generalists,Urology,244,14,12,18
+Urogynecologists,OB/GYN,351,18.5,14,26
+Urogynecologists,Urology,93,15,13.5,20
