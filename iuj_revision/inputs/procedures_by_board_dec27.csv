@@ -1,0 +1,14 @@
+surgeon_group,procedure,n_2013,active_2013,n_2023,active_2023
+General urologists,Sling,208,8710,49,8976
+General urologists,Prolapse repair,73,8710,65,8976
+General urologists,Urethral bulking,64,8710,70,8976
+General urologists,Bladder botulinum toxin,101,8710,700,8976
+General urologists,Sacral nerve stimulation,158,8710,244,8976
+General urologists,Cystoscopy,7474,8710,7335,8976
+General OB/GYNs,Sling,141,27012,94,22445
+General OB/GYNs,Prolapse repair,172,27012,114,22445
+General OB/GYNs,Urethral bulking,NA,27012,22,22445
+General OB/GYNs,Bladder botulinum toxin,NA,27012,50,22445
+General OB/GYNs,Sacral nerve stimulation,26,27012,20,22445
+General OB/GYNs,Cystoscopy,111,27012,89,22445
+General OB/GYNs,Hysterectomy,119,27012,197,22445

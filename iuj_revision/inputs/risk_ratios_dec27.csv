@@ -1,0 +1,8 @@
+check_order,check_label,n_physicians,risk_ratio,ci_low,ci_high
+1,No adjustment,842,2.91,2.34,3.61
+2,Same starting volume,842,2.38,1.92,2.96
+3,Also years since graduation and sex,807,2.08,1.68,2.58
+4,Also seen in one or both starting years,842,2.37,1.90,2.95
+5,"OB/GYN-trained, certified by 2014",455,2.06,1.55,2.73
+6,Only surgeons still billing Medicare,723,2.01,1.64,2.47
+7,Only surgeons seen in both starting years,470,1.74,1.39,2.19

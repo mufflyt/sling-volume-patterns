@@ -9,7 +9,16 @@ the project was not tagged during development.
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- `iuj_revision/`: the revision analysis package (code, plans, inputs and group
+  totals), with its own tests and GitHub check. No physician-level data.
+
+### Fixed
+
+- **An empty middle initial could be read as a name.** Some years of the
+  Medicare service files store it as the text "NA". `read_billing_clues()` now
+  reads that as missing, so it can't agree or disagree with the board's list.
 
 ## [0.9.0] - 2026-08-17
 

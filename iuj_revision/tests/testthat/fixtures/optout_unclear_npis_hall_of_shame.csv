@@ -1,0 +1,6 @@
+First Name,Last Name,npi,Specialty,Optout Effective Date,Optout End Date,State Code
+Ada,Madeup,1000000001,Urology,01/15/2019,01/15/2025,CO
+Ada,Madeup,1000000001,Urology,01/15/2019,01/15/2025,CO
+Ben,Madeup,1000000002.0,Obstetrics & Gynecology,06/01/2021,06/01/2025,CO
+Cal,Madeup,,Urology,06/01/2021,06/01/2025,CO
+Dee,Madeup,1.00E+09,Urology,06/01/2021,06/01/2025,CO

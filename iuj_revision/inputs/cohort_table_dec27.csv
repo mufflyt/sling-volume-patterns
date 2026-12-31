@@ -1,0 +1,6 @@
+specialty_group,n_physicians,n_physician_years,n_services,median_volume,p25_volume,p75_volume
+URPS (OB/GYN),630,3525,83102,19,14,29
+URPS (urology),151,697,13292,16,13,22
+Urology,377,1233,21833,15,12,20
+General OB/GYN,353,1043,20103,16,12,23
+MIGS,10,41,966,16,12,23
